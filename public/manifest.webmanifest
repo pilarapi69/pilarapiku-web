@@ -1,0 +1,15 @@
+{
+  "name": "AnimeStream",
+  "short_name": "AnimeStream",
+  "description": "Streaming Anime & Donghua Sub Indo HD",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0a17",
+  "theme_color": "#7c3aed",
+  "icons": [
+    {"src": "/icons/icon.svg", "sizes": "192x192", "type": "image/svg+xml", "purpose": "any maskable"},
+    {"src": "/icons/icon.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
